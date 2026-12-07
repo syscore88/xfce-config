@@ -141,7 +141,10 @@
       <property name="show-command-restart" type="bool" value="true"/>
       <property name="show-command-logoutuser" type="bool" value="true"/>
       <property name="recent" type="array">
-        <value type="string" value="org.mozilla.firefox.desktop"/>
+        <value type="string" value="xfce4-terminal-emulator.desktop"/>
+        <value type="string" value="xfce-ui-settings.desktop"/>
+        <value type="string" value="panel-preferences.desktop"/>
+        <value type="string" value="xfce4-mime-settings.desktop"/>
         <value type="string" value="xfce4-terminal.desktop"/>
       </property>
     </property>
