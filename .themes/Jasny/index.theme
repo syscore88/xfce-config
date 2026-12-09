@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Jasny
+Comment=Lovely light flat theme with transparent elements
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Jasny
+MetacityTheme=Mint-Y
+IconTheme=Jasny
+CursorTheme=Jasny
+ButtonLayout=menu:minimize,maximize,close
