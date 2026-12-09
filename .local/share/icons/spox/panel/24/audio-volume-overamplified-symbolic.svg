@@ -1,9 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" version="1.1" viewBox="-4 -4 24 24">
+<svg width="24" height="24" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#dfdfdf; } .ColorScheme-Highlight { color:#4285f4; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }
+   .ColorScheme-Text { color:#f2f2f2; } .ColorScheme-Highlight { color:#4285f4; }
   </style>
  </defs>
- <path style="fill-opacity:.3;fill:currentColor;" class="ColorScheme-Text" d="m7.135 0.21-5.071 4.452h-1.039c-0.566 0-1.025 0.458-1.025 1.025v4.627c0 0.567 0.459 1.025 1.025 1.025h1.039l5.071 4.452v-15.581z"/>
- <path style="fill:currentColor;" class="ColorScheme-Text" d="m7.135 0.21v15.581l-5.335-4.452h-0.775c-0.566 0-1.025-0.458-1.025-1.025v-4.627c0-0.567 0.459-1.025 1.025-1.025h0.775l5.335-4.452zm-1.113 2.3-3.531 3.024c-0.197 0.156-0.441 0.241-0.691 0.241h-0.687v4.451h0.687c0.25-0 0.494 0.085 0.691 0.241l3.531 3.024v-10.981zm6.474-1.604v14.188c0 0.387-0.312 0.696-0.696 0.696-0.383 0-0.695-0.309-0.695-0.696v-14.188c0-0.384 0.312-0.697 0.695-0.697 0.384-0 0.696 0.313 0.696 0.697zm3.027 2.311v9.876c0 0.385-0.311 0.695-0.695 0.695s-0.696-0.31-0.696-0.695v-9.876c0-0.384 0.312-0.695 0.696-0.695s0.695 0.311 0.695 0.695zm-5.855 1.636v6.605c0 0.384-0.312 0.696-0.695 0.696-0.384-0-0.696-0.312-0.696-0.696v-6.605c0-0.385 0.312-0.697 0.696-0.697 0.383-0 0.695 0.312 0.695 0.697z"/>
+ <g transform="translate(3 2.9995)" class="ColorScheme-Text" fill="currentColor">
+  <rect y="6" width="5" height="4" ry="1"/>
+  <path d="m6 3-3 3v4l3 3z"/>
+  <g>
+   <path d="M 13.139,1.428 C 12.594,1 12,1.652 12.455,2.16 A 8,8 0 0 1 15,8 8,8 0 0 1 12.446,13.852 C 12,14.323 12.626,15 13.123,14.58 A 9,9 0 0 0 16,8 9,9 0 0 0 13.139,1.428 Z"/>
+   <path d="m10.775 2.889c-0.587-0.535-1.199 0.225-0.684 0.732a6 6 0 0 1 1.909 4.379 6 6 0 0 1-1.916 4.389c-0.469 0.446 0.173 1.146 0.68 0.728a7 7 0 0 0 2.236-5.117 7 7 0 0 0-2.225-5.111z"/>
+   <path d="M 8.41,4.35 C 7.89,3.856 7.255,4.57 7.727,5.08 A 4,4 0 0 1 9,8 4,4 0 0 1 7.723,10.926 c -0.473,0.43 0.14,1.152 0.68,0.73 A 5,5 0 0 0 10,8 5,5 0 0 0 8.41,4.35 Z"/>
+  </g>
+ </g>
 </svg>
