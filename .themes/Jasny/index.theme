@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Jasny
+Comment=Light variant of Agata using Nord blue accents
+Author=Deivid
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Jasny
+MetacityTheme=Jasny
+IconTheme=Adwaita
+CursorTheme=Jasny
+ButtonLayout=:minimize,maximize,close
